@@ -3,11 +3,14 @@ package com.tecsup.tecsupstore
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
-import androidx.compose.material3.MaterialTheme
+import androidx.activity.enableEdgeToEdge
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContent { MaterialTheme { AppNavegacion() } }
+        enableEdgeToEdge()
+        setContent {
+            AppNavegacion()
+        }
     }
 }
