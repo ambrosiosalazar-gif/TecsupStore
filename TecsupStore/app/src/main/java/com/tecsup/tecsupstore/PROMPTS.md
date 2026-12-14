@@ -1,5 +1,14 @@
-# Prompts usados (asistente: Claude)
+# PROMPTS.md
 
-1. "ayudame a hacer esto paso a paso" (con el enunciado del examen adjunto)
-2. "el profesor dice q no hace falta q se puede usar ia normalmente sin ningun tipo de problema"
-3. "generame uno" (proyecto TECSUP Store simplificado, con menú, drawer y badge de favoritos)
+## Fase 2 — Mejora con IA
+
+**Asistente utilizado:** Claude
+
+### Prompt 1 — Generación del proyecto
+"Genérame un proyecto TECSUP Store simplificado que incluya menú, NavigationDrawer y badge contador de Favoritos".
+
+### Prompt 2 — Implementación de la mejora
+Solicitud de implementación del badge contador de Favoritos en el NavigationDrawer, conectado con los productos marcados como favoritos desde el DropdownMenu.
+
+### Objetivo de la mejora
+Implementar un contador visual en el ítem Favoritos del NavigationDrawer que se actualice según la cantidad de productos marcados como favoritos.
